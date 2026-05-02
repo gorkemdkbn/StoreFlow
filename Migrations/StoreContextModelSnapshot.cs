@@ -29,11 +29,11 @@ namespace StoreFlow.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CategoryId"));
 
-                    b.Property<string>("name")
+                    b.Property<string>("CategoryName")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<bool>("satuts")
+                    b.Property<bool>("CategoryStatus")
                         .HasColumnType("bit");
 
                     b.HasKey("CategoryId");
