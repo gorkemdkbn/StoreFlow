@@ -40,8 +40,16 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[/Users/gorkemdikbakan/RiderProjects/StoreFlow/StoreFlow/Views/Shared/Components/_ActivityDashboardComponentPartial/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0NvbXBvbmVudHMvX0FjdGl2aXR5RGFzaGJvYXJkQ29tcG9uZW50UGFydGlhbC9EZWZhdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [/Users/gorkemdikbakan/RiderProjects/StoreFlow/StoreFlow/Views/Shared/Components/_CardStatisticsDashboardComponentPartial/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0NvbXBvbmVudHMvX0NhcmRTdGF0aXN0aWNzRGFzaGJvYXJkQ29tcG9uZW50UGFydGlhbC9EZWZhdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gorkemdikbakan/RiderProjects/StoreFlow/StoreFlow/Views/Shared/Components/_ChartDashboardComponentPartial/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0NvbXBvbmVudHMvX0NoYXJ0RGFzaGJvYXJkQ29tcG9uZW50UGFydGlhbC9EZWZhdWx0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/gorkemdikbakan/RiderProjects/StoreFlow/StoreFlow/Views/Shared/Components/_HeadDashboardComponentPartial/Default.cshtml]
@@ -54,6 +62,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [/Users/gorkemdikbakan/RiderProjects/StoreFlow/StoreFlow/Views/Shared/Components/_RightSidebarDashboardComponentPartial/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0NvbXBvbmVudHMvX1JpZ2h0U2lkZWJhckRhc2hib2FyZENvbXBvbmVudFBhcnRpYWwvRGVmYXVsdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/gorkemdikbakan/RiderProjects/StoreFlow/StoreFlow/Views/Shared/Components/_SalesStatusDashboardComponentPartial/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0NvbXBvbmVudHMvX1NhbGVzU3RhdHVzRGFzaGJvYXJkQ29tcG9uZW50UGFydGlhbC9EZWZhdWx0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/gorkemdikbakan/RiderProjects/StoreFlow/StoreFlow/Views/Shared/Components/_SidebarComponentPartial/Default.cshtml]

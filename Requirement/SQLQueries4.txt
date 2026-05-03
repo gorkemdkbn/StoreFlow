@@ -1,0 +1,8 @@
+INSERT INTO Activities (Title, Description, ActivityTime) VALUES
+('Sevkiyat Planlama', 'Günlük sevkiyat planı', '09:00:00'),
+('Kargo Çıkış İşlemi', 'Tüm kargolar yola çıktı', '11:30:00'),
+('Depo Stok Sayımı', 'Depo stokları sayıldı', '14:00:00'),
+('Haftalık Ekip Toplantı', 'Ekip ile durum görüşüldü', '16:00:00'),
+('Mal Kabul İşlemi', 'Yeni ürünler depoya alındı', '18:15:00');
+
+----------------------------------------------------------------------------

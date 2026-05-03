@@ -15,5 +15,8 @@ public class Order
     public decimal TotalPrice { get; set; }
     
     public DateTime OrderDate { get; set; }
+
+    public Product Product { get; set; }
+    public Customer Customer { get; set; }
     
 }

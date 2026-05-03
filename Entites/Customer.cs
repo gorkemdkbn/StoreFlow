@@ -9,4 +9,6 @@ public class Customer
     public string? CustomerDistrict { get; set; }
     public decimal CustomerBalance { get; set; }
     public string? CustomerImgUrl { get; set; }
+
+    public List<Order> Orders { get; set; }
 }
