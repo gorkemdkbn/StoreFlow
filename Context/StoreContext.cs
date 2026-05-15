@@ -18,4 +18,5 @@ public class StoreContext : DbContext
     public DbSet<Order> Orders { get; set; }
     
     public DbSet<Activity> Activities { get; set; }
+    public DbSet<Todo> Todos { get; set; } 
 }
